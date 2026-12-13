@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "MyDoc Клиника",
+    "slug": "mydoc-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "kz.mydoc.hackathon"
+    },
+    "android": {
+      "package": "kz.mydoc.hackathon",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D9488"
+      }
+    },
+    "plugins": ["expo-secure-store"]
+  }
+}
