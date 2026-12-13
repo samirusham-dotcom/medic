@@ -3,8 +3,9 @@
 Мобильное приложение (iOS и Android, React Native + Expo) для действующей МИС MyDoc. Работает через существующий REST API MyDoc, новую МИС или базу данных не создаёт.
 
 ## Ссылки
-- Демо (открыть через Expo Go): [ССЫЛКА ИЗ EAS UPDATE]
-- Репозиторий: [ССЫЛКА НА GITHUB]
+- Демо (открыть через Expo Go): [https://expo.dev/accounts/samirusham/projects/mydoc-mobile/updates/806c8599-944a-4472-ab18-16406323fefa
+]
+- Репозиторий: [https://github.com/samirusham-dotcom/medic]
 
 ## Тестовый вход
 - Пациент: телефон [НОМЕР], пароль [ПАРОЛЬ]
